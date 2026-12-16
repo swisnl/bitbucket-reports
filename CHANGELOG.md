@@ -6,7 +6,9 @@ Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) princi
 
 ## [Unreleased]
 
-- Nothing.
+### Added
+
+- Support for Guzzle 8.
 
 ## [0.1.1] - 2025-01-31
 
